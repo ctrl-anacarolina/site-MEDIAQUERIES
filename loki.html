@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetSearch - Loki</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        @font-face {
+            font-family: 'carol';
+            src: url('./fontes/Coolvetica.otf');
+        }
+        @font-face {
+            font-family: 'ana';
+            src: url('./fontes/Sweetest.ttf');
+        }
+        h1 {
+            font-family: 'ana', sans-serif !important;
+        }
+        h5, h4 {
+            font-family: 'carol', sans-serif !important;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="PetSearch" href="./index.html"><img src="./img/logo.png" alt="PetSearch" width="250px"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="./index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="./index.html#sobre">Sobre nós</a></li>
+        <li class="nav-item"><a class="nav-link" href="./index.html#pets">Pets para adoção</a></li>
+        <li class="nav-item"><a class="nav-link" href="./index.html#contato">Fale conosco</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="pet-pagina py-5">
+    <div class="small-container container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 col-imagem-pet">
+                <img src="./img/Loki.png" class="img-fluid rounded" alt="Gato preto SRD filhote">
+            </div>
+            <div class="col-lg-6 col-texto-pet">
+                <h1>🐾 Conheça o Loki:</h1>
+                <h3 class="my-3">Sobre o Loki</h3>
+                
+                <ul>
+                    <li><strong>Espécie:</strong> Felino (O mini pantera mais lindo que você já viu)</li>
+                    <li><strong>Idade:</strong> 4 meses</li>
+                    <li><strong>Personalidade:</strong> Faz jus ao nome! É brincalhão, extremamente curioso, adora caçar brinquedos invisíveis pela casa e, quando cansa da "traquinagem", vira o gato mais carente do mundo, roncando feito um motorzinho no seu colo.</li>
+                </ul>
+
+                <p class="mt-4">O Loki é aquele filhote cheio de vida que vai transformar qualquer rotina em diversão. Ele se dá super bem com outros gatinhos e adora um colinho quente para tirar os cochilos da tarde. É a companhia ideal para quem quer um amigo presente, expressivo e muito carinhoso.</p>
+                <p>💌 Quer dar um final feliz para essa história?</p>
+                <p>Entre em contato conosco para saber mais sobre o processo de adoção responsável e agendar uma visita para conhecer o Loki de perto!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="contato py-5">
+  <div class="container-contato container">
+    <div class="row">
+      <div class="col-lg-5 m-auto text-center">
+        <h1>Fale Conosco</h1>
+      </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-lg-4">
+            <h6>Localização</h6>
+            <p>Brasília-DF</p>
+            <h6>Telefone</h6>
+            <p>00 00000-0000</p>
+            <h6>E-mail</h6>
+            <p>anacarolina.lsantos@a.ucb.br</p>
+        </div>
+        <div class="col-lg-8">
+            <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Escreva aqui sua dúvida</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+
+<footer id="rodape-site" class="text-center py-4">
+    <p>© 2026 PetSearch. Todos os direitos reservados.</p>
+</footer>
+</html>
